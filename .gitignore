@@ -3,3 +3,6 @@
 ################################################################################
 
 /.vs
+
+# local Claude Code worktrees (never commit; they become broken submodule gitlinks)
+.claude/worktrees/
